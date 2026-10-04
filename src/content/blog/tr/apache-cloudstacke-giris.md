@@ -26,7 +26,7 @@ CloudStack bir **IaaS** çözümünden beklediğimiz; işlem gücü yönetimi (*
 
 CloudStack yine **OpenStack** gibi VMware vSphere, KVM, XenServer, XenProject ve Hyper-V, bununla birlikte OVM and LXC konteynerlarını bilinen popular çoğu hypervizörü desteklemektedir.
 
-#### *Case Studies — Vaka Analizleri*
+#### *Case Studies: Vaka Analizleri*
 
 Karşıma çıkan bir iş için CloudStack’ı araştırdığımdan bana verilen işi, çözülmesi gereken bu sorunu daha önce birileri deneyimlemiş mi diye araştırma yaparken yerli ve yabancı bazı vaka analizi incelemelerine denk geldim ve bu konuya da biraz baktım.
 

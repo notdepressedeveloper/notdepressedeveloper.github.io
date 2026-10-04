@@ -87,7 +87,12 @@ function runCommand(dialog: HTMLDialogElement, raw: string): void {
     return;
   }
 
-  if (command === "github" || command === "linkedin") {
+  if (
+    command === "twitch" ||
+    command === "kick" ||
+    command === "github" ||
+    command === "medium"
+  ) {
     const href = source.getAttribute(`data-run-${command}`) ?? "";
     if (!isConfigured(href)) {
       setStatus(dialog, interpolate(missing, command), "error");

@@ -1,8 +1,8 @@
-# Sevilay Erkan — personal site
+# notdepressed.dev
 
-Astro + TypeScript personal engineering site. Windows XP inspired, not a desktop simulator. Static output, no CMS, no React/Vue/Tailwind.
+Astro + TypeScript streamer site for notDepresseDeveloper. Windows XP inspired, not a desktop simulator. Static output, no CMS, no React/Vue/Tailwind.
 
-Identity: **QA Engineer who tests, automates and builds things.**
+Identity: **coding, QA, side projects and livestreams.**
 
 Default language is **Turkish** (`/tr/`). English lives at `/en/`. Root `/` redirects to the saved locale, or Turkish if none is saved.
 
@@ -68,11 +68,13 @@ XP Run box on pages that have the taskbar. Theme and language stay as they are. 
 | `about` | About |
 | `streams` | Streams |
 | `contact` | Contact |
+| `twitch` | Twitch from `src/config/site.ts`, new tab |
+| `kick` | Kick from `src/config/site.ts`, new tab |
 | `github` | GitHub from `src/config/site.ts`, new tab |
-| `linkedin` | LinkedIn from `src/config/site.ts`, new tab |
+| `medium` | Medium from `src/config/site.ts`, new tab |
 | `help` | Shows this list in the dialog |
 
-If a GitHub or LinkedIn URL is missing from `src/config/site.ts`, the dialog stays open and says the link is missing.
+If a Twitch, Kick, GitHub or Medium URL is missing from `src/config/site.ts`, the dialog stays open and says the link is missing.
 
 ### Hidden console (easter egg)
 
@@ -92,8 +94,8 @@ Navigation commands use the current locale. `clear` wipes output, `exit` closes,
 - **Start** on the taskbar goes home
 - Window **minimize / maximize / close** and explorer **menu** open small XP dialogs (they do not actually minimize the browser)
 - Project / skill icons can open properties dialogs
-- Footer tray penguin opens the hidden console; Online is status text
-- Penguin stays a small easter egg (cap: a few appearances, not the brand). 404 recovery copy mentions it too
+- Footer tray penguin opens the hidden console; the tray also shows `penguin.exe`. Online is status text
+- Penguin is a visible mascot here (tray label, home monitor, task manager, 404). Still not a redesign, and there is no game yet
 
 ---
 
@@ -106,8 +108,8 @@ npm run build
 npm run preview
 ```
 
-- `dev` — `http://localhost:4321`
-- `build` — static files in `dist/`
-- `preview` — serve the production build
+- `dev`: `http://localhost:4321`
+- `build`: static files in `dist/`
+- `preview`: serve the production build
 
 Stack: Astro, TypeScript, custom CSS, Content Collections, a little vanilla JS (`src/scripts/`). No extra UI libraries.

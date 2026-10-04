@@ -1,6 +1,6 @@
 ---
 title: "ISTQB vs Gerçek Hayat #1: ISTQB Nedir, CTFL Ne İşe Yarar ve Test Sadece Bug Bulmak mıdır?"
-description: "ISTQB nedir, CTFL ne işe yarar, test yalnızca bug bulmak mıdır — CTFL çalışmasını gerçek QA deneyimiyle birlikte ele alan serinin ilk yazısı."
+description: "ISTQB nedir, CTFL ne işe yarar, test yalnızca bug bulmak mıdır. CTFL çalışmasını gerçek QA deneyimiyle birlikte ele alan serinin ilk yazısı."
 publishDate: 2026-10-02
 category: QA
 tags:

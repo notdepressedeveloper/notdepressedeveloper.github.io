@@ -6,14 +6,20 @@ interface Props {
   category: string;
   description: string;
   date?: string;
-  status: "Live" | "Archived" | "Planned";
+  status: "Live" | "Archived" | "Planned" | "Active";
   href?: string;
 }
 
 const { title, category, description, date, status, href } = Astro.props;
 const t = ui(getLocaleFromPath(Astro.url.pathname)).streams;
 const statusLabel =
-  status === "Live" ? t.live : status === "Planned" ? t.planned : t.archived;
+  status === "Live"
+    ? t.live
+    : status === "Planned"
+      ? t.planned
+      : status === "Active"
+        ? t.active
+        : t.archived;
 ---
 
 <article class="stream-card">
@@ -25,6 +31,7 @@ const statusLabel =
         {
           "stream-card__status--live": status === "Live",
           "stream-card__status--planned": status === "Planned",
+          "stream-card__status--active": status === "Active",
         },
       ]}
     >
@@ -87,6 +94,12 @@ const statusLabel =
     border-color: var(--xp-stream-soon-border);
     background: var(--xp-stream-soon-bg);
     color: var(--xp-stream-soon-text);
+  }
+
+  .stream-card__status--active {
+    border-color: var(--xp-stream-active-border);
+    background: var(--xp-stream-active-bg);
+    color: var(--xp-stream-active-text);
   }
 
   .stream-card h3 {

@@ -1,9 +1,10 @@
 ---
 interface Props {
   label?: string;
+  caption?: string;
 }
 
-const { label = "penguin.exe is running" } = Astro.props;
+const { label = "penguin.exe is running", caption = "penguin.exe" } = Astro.props;
 ---
 
 <button
@@ -15,7 +16,8 @@ const { label = "penguin.exe is running" } = Astro.props;
   aria-controls="xp-console"
   data-xp-dialog-open="xp-console"
 >
-  <span aria-hidden="true">🐧</span>
+  <span class="penguin-status__mark" aria-hidden="true">🐧</span>
+  {caption && <span class="penguin-status__caption">{caption}</span>}
 </button>
 
 <style>
@@ -23,14 +25,26 @@ const { label = "penguin.exe is running" } = Astro.props;
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    gap: 4px;
     margin: 0;
-    padding: 0 2px;
+    padding: 0 4px;
     border: 1px solid transparent;
     background: transparent;
     color: inherit;
     font: inherit;
     line-height: 1;
     cursor: pointer;
+  }
+
+  .penguin-status__mark {
+    font-size: 15px;
+    line-height: 1;
+  }
+
+  .penguin-status__caption {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
   }
 
   .penguin-status:hover {
@@ -47,6 +61,10 @@ const { label = "penguin.exe is running" } = Astro.props;
     .penguin-status {
       min-width: 32px;
       min-height: 32px;
+    }
+
+    .penguin-status__caption {
+      display: none;
     }
   }
 </style>

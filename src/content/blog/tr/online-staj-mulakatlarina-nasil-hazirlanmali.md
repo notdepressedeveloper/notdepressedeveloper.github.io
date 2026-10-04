@@ -27,7 +27,7 @@ Ben de staj mülakatlarından önce çok heyecanlanıyordum şu soruların cevap
 - 3–4 dklık **teknik anlamda bildiklerini, yaptıkların**ı anlatma (**kullandığın diller, frameworkler, teknolojiler, projeler, şu an ne ile uğraşıyorsun, neyi hedefliyorsun yakın gelecekte teknik olarak** vs)
 - 3–4 dk **başvurduğun alanla ilgili yaptıkların** (fe, be, qa, devops, vs.),
 - Varsa **daha önce yaptığın projelerin özeti**
-- Varsa **daha önce yaptığın takım çalışmalarına ait bir özet** birkaç cümlelik (ne yaptınız, **ekip içi karşılaştığınız sorunlar neydi nasıl çözdünüz** — bunlar ayrı soru olarak da mülakatlarda gelebilir)
+- Varsa **daha önce yaptığın takım çalışmalarına ait bir özet** birkaç cümlelik (ne yaptınız, **ekip içi karşılaştığınız sorunlar neydi nasıl çözdünüz**. Bunlar ayrı soru olarak da mülakatlarda gelebilir)
 - **kendini geliştirmek, bilgilerini güncel tutmak için neler yapıyor, nereleri takip ediyorsun?**
 - **sosyal** anlamda neler yapıyorsun, **hobilerin** var mı? (sorulabiliyor bazen, benim hobim neydi, ne diyeceğim vs diye heyecanlanmıyorsun görüşmede sorulunca, yaşandı malesef :’) )
 

@@ -1,14 +1,13 @@
 export const siteConfig = {
-  name: "Sevilay Erkan",
-  title: "Sevilay Erkan",
-  tagline: "QA Engineer who tests, automates and builds things.",
+  name: "notDepresseDeveloper",
+  title: "notDepresseDeveloper",
+  tagline: "Coding, QA, side projects and livestreams.",
   defaultDescription:
-    "QA Engineer who tests, automates and builds things.",
-  siteUrl: "https://sevilayerkan.dev",
-  email: "sevilayerkan2@gmail.com",
+    "notDepresseDeveloper. Coding, QA, side projects, livestreams and a penguin that keeps showing up.",
+  siteUrl: "https://notdepressed.dev",
+  email: "notdepressedeveloper@gmail.com",
   github: "https://github.com/sevilayerkan",
-  linkedin: "https://www.linkedin.com/in/sevilayerkan/",
-  medium: "https://medium.com/@sevilayerkan",
+  medium: "https://medium.com/@notdepressedeveloper",
   twitch: {
     url: "https://www.twitch.tv/notdepressedeveloper",
     handle: "notDepresseDeveloper",
@@ -22,7 +21,7 @@ export const siteConfig = {
   defaultOgImageReady: false,
 } as const;
 
-export type ProfessionalLinkKey = "email" | "github" | "linkedin" | "medium";
+export type ContactLinkKey = "email" | "twitch" | "kick" | "github" | "medium";
 export type StreamingLinkKey = "twitch" | "kick";
 
 export function emailHref(): string {
@@ -41,8 +40,8 @@ export function siteHostname(): string {
   }
 }
 
-export function professionalLinks(): Array<{
-  key: ProfessionalLinkKey;
+export function contactLinks(): Array<{
+  key: ContactLinkKey;
   href: string;
   detail: string;
   external: boolean;
@@ -55,21 +54,27 @@ export function professionalLinks(): Array<{
       external: false,
     },
     {
-      key: "github",
-      href: siteConfig.github,
-      detail: siteConfig.github,
+      key: "twitch",
+      href: siteConfig.twitch.url,
+      detail: siteConfig.twitch.handle,
       external: true,
     },
     {
-      key: "linkedin",
-      href: siteConfig.linkedin,
-      detail: siteConfig.linkedin,
+      key: "kick",
+      href: siteConfig.kick.url,
+      detail: siteConfig.kick.handle,
+      external: true,
+    },
+    {
+      key: "github",
+      href: siteConfig.github,
+      detail: "github.com/sevilayerkan",
       external: true,
     },
     {
       key: "medium",
       href: siteConfig.medium,
-      detail: siteConfig.medium,
+      detail: "medium.com/@notdepressedeveloper",
       external: true,
     },
   ];

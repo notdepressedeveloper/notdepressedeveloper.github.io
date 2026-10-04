@@ -26,18 +26,19 @@ export const en = {
     language: "Regional and Language Options",
     online: "Online",
     penguin: "penguin.exe is running",
+    penguinCaption: "penguin.exe",
     run: "Run",
   },
   chrome: {
     minimizeTitle: "Minimize",
     minimizeBody:
-      "I'd tuck this window away if I could. For now it stays put — this is still a website, just dressed like 2001.",
+      "I'd tuck this window away if I could. For now it stays put. This is still a website, just dressed like 2001.",
     maximizeTitle: "Maximize",
     maximizeBody:
       "It's already taking a polite amount of space. If you need more room, your browser's full-screen will be kinder than this button.",
     closeTitle: "Close",
     closeBody:
-      "No rush — you can stay as long as you like. If you do need to leave, the menu below is a gentler exit than this little red X.",
+      "No rush. You can stay as long as you like. If you do need to leave, the menu below is a gentler exit than this little red X.",
     menuTitle: "Explorer",
     menuBody:
       "File, Edit and Help are here for the XP atmosphere. The real rooms of the site are in the beige bar just under the title.",
@@ -59,7 +60,7 @@ export const en = {
       "Standards and formats. Turkish is the default; English is the other official language of this little XP desk.",
     legend: "Language",
     enName: "English",
-    enHint: "Same rooms, same windows — labels and copy in English.",
+    enHint: "Same rooms, same windows. Labels and copy in English.",
     trName: "Türkçe",
     trHint: "The default language of this site.",
     note: "This choice is remembered on this browser. Theme stays put. No reboot, still not quite 2001.",
@@ -77,33 +78,33 @@ export const en = {
     items: "{n} item(s)",
     projectTasks: "Project Tasks",
     viewAllProjects: "View all projects",
-    aboutPortfolio: "About this portfolio",
+    aboutPortfolio: "About this site",
     otherPlaces: "Other Places",
     noteTasks: "Note Tasks",
     allNotes: "All notes",
   },
   home: {
-    welcomeTitle: "Welcome to Sevilay's Website",
-    eyebrow: "Hi, I'm Sevilay 👋",
-    headline: "QA Engineer who tests, automates and builds things.",
+    welcomeTitle: "Welcome to notdepressed.dev",
+    eyebrow: "Hi, I'm notDepresseDeveloper 👋",
+    headline: "I code, test, build and stream the messy parts.",
     metaTitle:
-      "Sevilay Erkan — QA Engineer who tests, automates and builds things.",
+      "notDepresseDeveloper: coding, QA, side projects and livestreams.",
     metaDescription:
-      "Personal engineering site for QA, test automation, API testing, side projects, and technical notes.",
+      "Streamer site for coding, QA, side projects, livestreams and a penguin that keeps showing up.",
     description:
-      "I work with software quality, test automation and APIs — and I like building useful little tools along the way.",
+      "QA and automation are still the work. Here I say them out loud: side projects, bugs, and whatever chat decides to derail.",
     viewProjects: "View My Projects",
     readBlog: "Read My Blog",
-    aboutRegion: "About Sevilay",
+    aboutRegion: "About notDepresseDeveloper",
     projectsRegion: "Featured projects",
     notesRegion: "Latest engineering notes",
     systemTitle: "System Properties",
     registeredTo: "Registered to:",
-    role: "QA Engineer",
+    role: "Streamer / QA",
     installed: "Installed Components",
-    extraSkill: "Building useful little tools",
+    extraSkill: "Livestreams and small tools",
     aboutBlurb:
-      "I care about software quality, useful automation and building practical tools that solve small real-world problems.",
+      "I test software, automate the boring parts and build small tools. Then I stream the bits that are actually interesting. penguin.exe has been running the whole time.",
     moreAbout: "More About Me",
   },
   notes: {
@@ -117,8 +118,8 @@ export const en = {
     englishOnly:
       "These notes are written in English for now. Opening one takes you to the English page.",
     intro:
-      "Short, practical write-ups from testing, automation, and the small tools I build when a workflow starts getting in the way.",
-    address: "C:\\Sevilay\\Engineering Notes",
+      "Short notes from testing, automation, and the small tools that show up when a workflow or a stream gets in the way.",
+    address: "C:\\notDepresseDev\\Engineering Notes",
     draft: "Draft",
     alsoIn: "Also in",
     originallyMedium: "Originally published on Medium",
@@ -128,15 +129,15 @@ export const en = {
     minutes: "{n} min read",
     back: "Back to Engineering Notes",
     metaDescription:
-      "Practical notes on test automation, APIs, and small tools I build along the way.",
+      "Notes on test automation, APIs, side projects and things that started on stream.",
   },
   projectsPage: {
     title: "Projects",
     metaDescription:
       "Side projects and tools around test automation, APIs, and small developer workflows.",
     windowTitle: "My Projects",
-    explorerTitle: "C:\\Sevilay\\Projects",
-    eyebrow: "C:\\Sevilay\\Projects",
+    explorerTitle: "C:\\notDepresseDev\\Projects",
+    eyebrow: "C:\\notDepresseDev\\Projects",
     heading: "Things I built, tested or experimented with.",
     intro:
       "I like projects that solve a real annoyance, improve a workflow or give me a reason to learn something by building it.",
@@ -147,6 +148,8 @@ export const en = {
     stack: "Stack",
     technologies: "Technologies",
     ask: "Ask me about this project",
+    store: "Store",
+    web: "Web",
     open: "Open Project",
     properties: "{name} Properties",
   },
@@ -197,130 +200,68 @@ export const en = {
     CLI: "CLI",
   },
   about: {
-    title: "About Sevilay",
+    title: "About",
     metaDescription:
-      "QA engineer since 2023 — API testing, automation, DevOps background, and small tools built in public.",
-    eyebrow: "System Properties",
-    heading: "About {name}",
-    p1: "I started working professionally in QA in 2023. Before that I spent time around infrastructure, so I still care about what happens behind the UI: APIs, pipelines, logs and the awkward middle of a failing request.",
-    p2: "I have been the first or only QA on a team, which meant helping set up how we test — not only executing cases. Day to day that looks like API testing, test design, automation, debugging, documentation and CI/CD related quality work. On the side I build small developer tools and share the interesting parts in public.",
-    pathTitle: "My engineering path",
-    controlTitle: "Control Panel",
-    valuesHeading: "Things I care about",
-    valuesIntro:
-      "Installed preferences. Not a mission statement — just the work I keep coming back to.",
-    skillsTitle: "Installed software",
-    skillsHeading: "Skills / technologies",
-    skillsIntro:
-      "Tools I actually use. No percentage bars — those would be fiction.",
-    viewProjects: "View Projects",
-    readNotes: "Read Engineering Notes",
-    contactMe: "Contact Me",
-    timeline: [
-      {
-        period: "2022",
-        title: "DevOps / infrastructure",
-        detail:
-          "Docker, OpenStack, CI/CD and small Python utilities around real systems.",
-      },
-      {
-        period: "2023",
-        title: "Started professional QA work",
-        detail:
-          "Moved into quality engineering as a first / sole QA, helping a team decide how to test.",
-      },
-      {
-        period: "2023–Now",
-        title: "QA engineering",
-        detail:
-          "API testing, test design, automation, debugging, documentation and CI/CD quality work.",
-      },
-      {
-        period: "Side projects",
-        title: "Tools and experiments",
-        detail:
-          "Browser extensions, developer utilities and whatever friction showed up that week.",
-      },
+      "QA, code, side projects and the technical rabbit holes we fall into on stream.",
+    eyebrow: "C:\\notDepresseDev\\About",
+    heading: "{name}",
+    intro:
+      "QA, code, side projects and the technical rabbit holes we fall into on stream.",
+    profileTitle: "System Properties",
+    registeredTo: "Registered to",
+    role: "QA / streamer",
+    fields: [
+      { label: "User", value: "notDepresseDeveloper" },
+      { label: "Alias", value: "notDepresseDev" },
+      { label: "Machine", value: "notdepressed.dev" },
+      { label: "Role", value: "QA, code, streams" },
+      { label: "Usually open", value: "APIs, automation, side projects" },
+      { label: "Live on", value: "Twitch, Kick" },
     ],
-    values: [
+    lanes: [
       {
-        title: "Quality engineering",
-        detail:
-          "Finding the useful failures, not collecting screenshots of the happy path.",
-      },
-      {
-        title: "Useful automation",
-        detail: "Automate the checks that save time. Leave the rest alone.",
-      },
-      {
-        title: "Developer experience",
-        detail:
-          "If a test or tool is painful to run, people will stop running it.",
-      },
-      {
-        title: "Clear documentation",
-        detail:
-          "A short note that another engineer can follow beats a clever internal wiki.",
-      },
-      {
-        title: "Building small useful tools",
-        detail:
-          "Most of my side projects start as a repeated annoyance during testing.",
-      },
-      {
-        title: "Learning in public",
-        detail:
-          "Write it down, stream it, or turn it into a note when it was actually interesting.",
-      },
-      {
-        title: "Open source / community",
-        detail:
-          "Share the parts that are reusable. Keep the rest honest and unfinished.",
-      },
-    ],
-    skillGroups: [
-      {
-        title: "Testing",
+        title: "Build",
         items: [
-          "Playwright",
-          "Cypress",
-          "Selenium",
-          "Postman",
-          "API Testing",
-          "BDD",
+          "Sometimes I build something from scratch on stream; sometimes I write a small tool to automate something repetitive.",
+          "It might be a browser extension, a script, some automation, or whatever side project I got curious about that day.",
+          "If it turns into something useful, it may become a repo. Sometimes it just stays on stream.",
         ],
       },
       {
-        title: "Engineering",
+        title: "Break",
         items: [
-          "JavaScript / TypeScript",
-          "Python",
-          "Docker",
-          "Linux",
-          "CI/CD",
-          "Git",
+          "This is where the QA side takes over. I poke at APIs, weird edge cases, and all the places people assume nobody will ever click.",
+          "If something fails, I usually want to understand why it failed, not just confirm that it did.",
+          "And if the same check keeps coming back, I’ll probably try to automate it.",
         ],
       },
       {
-        title: "Observability / workflow",
-        items: ["Grafana", "Jenkins", "Jira / Xray", "Kafka logs"],
+        title: "Talk",
+        items: [
+          "I’m not very good at quietly building something and moving on.",
+          "If a bug is interesting, it becomes stream content, and chat usually ends up joining the debugging session.",
+          "Sometimes we talk code, sometimes QA, and sometimes the weird parts of working in tech.",
+        ],
       },
     ],
+    linksTitle: "My Network Places",
+    penguinStatus: "Running",
+    penguinLine: "Most stable process on this desk. Still wants a fish.",
   },
   streams: {
-    title: "Building in Public",
+    title: "Streams",
     metaDescription:
-      "I build things live — test automation, small tools, experiments and whatever I am currently curious about.",
-    eyebrow: "C:\\Sevilay\\Streams",
+      "Live coding, QA, side projects and chat. Twitch: notDepresseDeveloper. Kick: notDepresseDev.",
+    eyebrow: "C:\\notDepresseDev\\Streams",
     intro:
-      "I build things live — test automation, small tools, experiments and whatever I am currently curious about. Streams are a way to think out loud, not a separate entertainment brand.",
+      "I go live to build, break and explain things: test automation, side projects, debugging, and the occasional wait-why-did-that-work. Twitch is notDepresseDeveloper. Kick is notDepresseDev.",
     recent: "Recent sessions",
-    usual: "What I usually stream",
+    usual: "What usually happens on stream",
     usualIntro:
-      "Typical sessions look like this. If a topic later turns into a useful write-up, it lands in Engineering Notes.",
+      "A normal stream looks like one of these. If a topic survives the chat, it might become a note.",
     toNotes: "From stream to notes",
     toNotesBody:
-      "Some streams stay messy on purpose. The ones that settle into a clear idea become blog posts — framework structure, API checks, or the story of a small tool.",
+      "Some streams stay messy. That's the point. The ones that turn into a clear idea land in the notes: a Playwright layout, an API check, or a small tool that started as a complaint.",
     readNotes: "Read Engineering Notes",
     watch: "Where I stream",
     twitch: "Twitch",
@@ -332,21 +273,30 @@ export const en = {
     live: "Live",
     archived: "Archived",
     planned: "Planned",
+    active: "Active",
     topics: [
       "QA automation",
       "Side projects",
-      "Build in public",
-      "Debugging",
-      "Learning sessions",
+      "Live debugging",
+      "Chat picks the next bug",
+      "penguin.exe cameos",
     ],
     sessions: [
       {
-        title: "Building a Playwright Framework From Scratch",
-        category: "QA Automation",
+        title: "ISTQB vs Real Life",
+        category: "QA",
         description:
-          "Folder layout, fixtures and the rules that keep a Playwright suite from turning into a pile of copied login tests.",
-        date: "Sep 2026",
-        status: "Archived",
+          "The CTFL syllabus next to real QA work. First session: what ISTQB and CTFL are, and whether testing is only finding bugs.",
+        date: "Oct 2026",
+        status: "Active",
+      },
+      {
+        title: "Portfolio Website Design",
+        category: "Web",
+        description:
+          "This site. XP windows, two themes, and the same rooms in Turkish and English.",
+        date: "Oct 2026",
+        status: "Active",
       },
       {
         title: "Building a Mock Data Generator",
@@ -357,10 +307,10 @@ export const en = {
         status: "Archived",
       },
       {
-        title: "Can You Break It?",
-        category: "Software Testing",
+        title: "Building a Playwright Framework From Scratch",
+        category: "QA Automation",
         description:
-          "A planned session for exploratory testing: find the weird path, then talk through how you would report it.",
+          "Folder layout, fixtures and the rules that keep a Playwright suite from turning into a pile of copied login tests.",
         date: "TBA",
         status: "Planned",
       },
@@ -369,28 +319,27 @@ export const en = {
   contact: {
     title: "Contact",
     metaDescription:
-      "Talk about QA, automation, developer tools or a project — email, GitHub, LinkedIn or Medium.",
+      "Twitch, Kick and Medium. Or email, if the bug can wait.",
     eyebrow: "Network connections",
-    heading:
-      "Want to talk about QA, automation, developer tools or a project?",
+    heading: "Want to drop into chat, talk about a bug, or poke at a side project?",
     intro:
-      "No form, no ticket queue. Pick a channel below — email, GitHub, LinkedIn or Medium.",
+      "No form and no ticket queue. Twitch and Kick are the live channels. Medium is the quieter one.",
     controlTitle: "Control Panel",
     availabilityTitle: "Availability",
     availability:
-      "Open to conversations about QA engineering, automation, developer tooling and interesting projects.",
+      "Around for streams, QA talk, side projects and messages that start with a weird bug.",
     pending: "Link not published yet",
     newTab: "(opens in a new tab)",
     email: "Email",
+    twitch: "Twitch",
+    kick: "Kick",
     github: "GitHub",
-    linkedin: "LinkedIn",
     medium: "Medium",
     homeTitle: "Contact",
     homeEyebrow: "Connection available",
-    homeHeading:
-      "Want to talk about QA, automation or something you're building?",
+    homeHeading: "Building something, or just here for the stream?",
     homeBody:
-      "Reach out for engineering conversations, project ideas or collaboration.",
+      "Chat is open on Twitch and Kick. Email still works if the bug can wait.",
     emailMe: "Email Me",
     contactPage: "Contact Page",
   },
@@ -404,17 +353,17 @@ export const en = {
     cpu: "CPU Usage: probably fine",
     applications: "Applications",
     applicationsBody:
-      "You're already looking at Applications. The other tabs are mostly for the XP mood — they still have something nice to say.",
+      "You're already looking at Applications. The other tabs are mostly for the XP mood. They still have something nice to say.",
     processesTab: "Processes",
     processesBody:
-      "A few things are running: this site, a handful of ideas, and penguin.exe. That last one has been very well behaved.",
+      "A few things are running: this site, a stream idea, and penguin.exe. That last one would like a promotion.",
     performance: "Performance",
     performanceBody:
       "CPU usage looks calm. No kernel panic, just a few beige windows and a hopeful green hill.",
     tasks: [
-      "Building personal site",
-      "QA / Automation experiments",
-      "Writing engineering notes",
+      "Streaming soon, or already live",
+      "QA / side project experiments",
+      "Writing notes after the stream",
       "Too many browser tabs",
     ],
   },
@@ -457,21 +406,21 @@ export const en = {
   },
   errors: {
     title: "Page not found",
-    description: "This page is not on this desktop.",
+    description: "This page wandered off the desktop.",
     skipToHome: "Skip to home",
-    banner: "sevilayerkan.dev",
+    banner: "notdepressed.dev",
     heading: "PAGE_NOT_FOUND",
     message:
-      "The window you asked for is not on this desktop. The path is gone, or it never lived here.",
+      "The window you asked for is not on this desktop. The path left, or it never lived here.",
     technicalHeading: "Technical information",
     stop: "*** STOP: 0x00000404",
-    technical: "*** PAGE_NOT_FOUND — no matching window for this path.",
+    technical: "*** PAGE_NOT_FOUND. No matching window for this path.",
     recovery:
-      "penguin.exe is attempting a quiet recovery. You can also go back home.",
+      "penguin.exe is already on it. You can also just go home.",
     home: "Back to Home",
     penguinOpen: "Show penguin.exe message",
     penguinBody:
-      "penguin.exe is still running. The missing page is not its fault.",
+      "penguin.exe is still running. The missing page is not its fault. It would like a fish, but that is a separate ticket.",
   },
   run: {
     title: "Run",
@@ -481,7 +430,7 @@ export const en = {
     run: "Run",
     helpTitle: "Available commands",
     help:
-      "home, projects, blog, about, streams, contact, github, linkedin, help",
+      "home, projects, blog, about, streams, contact, twitch, kick, github, medium, help",
     unknown:
       "Windows cannot find '{cmd}'. Make sure you typed the name correctly, then try again.",
     missingLink:
@@ -495,9 +444,9 @@ export const en = {
     banner: "penguin.exe  [Version 0.1]\nType help for a list of commands.",
     help: "help  whoami  projects  blog  about  streams  contact  clear  date  penguin  exit",
     whoami:
-      "Sevilay Erkan — QA Engineer who tests, automates and builds things.",
+      "notDepresseDeveloper. Coding, QA, side projects and livestreams. penguin.exe is a coworker.",
     penguin:
-      "penguin.exe is already running in the tray. You found the hidden console. No fish were harmed.",
+      "penguin.exe is already in the tray, and a little less hidden on this site. You found the console. No fish were harmed.",
     notFound:
       "'{cmd}' is not recognized as an internal or external command,\noperable program or batch file.",
   },

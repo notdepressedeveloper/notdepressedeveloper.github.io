@@ -24,7 +24,7 @@ I also check what happens when the token is missing, expired, or belongs to the 
 
 I look at status codes, content type, and the shape of a typical JSON body. If `GET /orders/123` returns `200` with an empty object for a missing order, clients will treat that as success. If it returns `404` with an HTML error page, clients that expect JSON will fail in a different way.
 
-I pick one resource that is used everywhere — often the current user or a list endpoint — and write a small contract check: required fields present, types stable, unknown fields tolerated if the team agreed on that.
+I pick one resource that is used everywhere, often the current user or a list endpoint, and write a small contract check: required fields present, types stable, unknown fields tolerated if the team agreed on that.
 
 ## What does a validation error look like?
 

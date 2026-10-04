@@ -1,12 +1,12 @@
 ---
 import XPWindow from "./XPWindow.astro";
 import XPButton from "./XPButton.astro";
-import { emailHref, professionalLinks } from "../../config/site";
+import { contactLinks, emailHref } from "../../config/site";
 import { getLocaleFromPath, localizeHref, ui } from "../../i18n";
 
 const locale = getLocaleFromPath(Astro.url.pathname);
 const t = ui(locale).contact;
-const socials = professionalLinks().filter((item) => item.key !== "email");
+const socials = contactLinks().filter((item) => item.key !== "email");
 ---
 
 <XPWindow title={t.homeTitle}>
@@ -79,6 +79,7 @@ const socials = professionalLinks().filter((item) => item.key !== "email");
     margin: 0;
     color: var(--xp-muted-text);
     line-height: 1.6;
+    white-space: pre-line;
   }
 
   .home-contact__actions {

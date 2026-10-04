@@ -5,8 +5,10 @@ import { isConfigured, siteConfig } from "../../config/site";
 import { getLocaleFromPath, ui } from "../../i18n";
 
 const t = ui(getLocaleFromPath(Astro.url.pathname));
+const twitch = isConfigured(siteConfig.twitch.url) ? siteConfig.twitch.url : "";
+const kick = isConfigured(siteConfig.kick.url) ? siteConfig.kick.url : "";
 const github = isConfigured(siteConfig.github) ? siteConfig.github : "";
-const linkedin = isConfigured(siteConfig.linkedin) ? siteConfig.linkedin : "";
+const medium = isConfigured(siteConfig.medium) ? siteConfig.medium : "";
 ---
 
 <XPDialog id="run-dialog" title={t.run.title} size="sm" closeLabel={t.common.close}>
@@ -14,8 +16,10 @@ const linkedin = isConfigured(siteConfig.linkedin) ? siteConfig.linkedin : "";
     class="run-dialog"
     data-run-form
     id="run-dialog-form"
+    data-run-twitch={twitch}
+    data-run-kick={kick}
     data-run-github={github}
-    data-run-linkedin={linkedin}
+    data-run-medium={medium}
     data-run-unknown={t.run.unknown}
     data-run-missing={t.run.missingLink}
     data-run-empty={t.run.empty}

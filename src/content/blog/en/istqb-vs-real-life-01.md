@@ -1,6 +1,6 @@
 ---
 title: "ISTQB vs Real Life #1: What Is ISTQB, What Is CTFL, and Is Testing Just About Finding Bugs?"
-description: "What ISTQB and CTFL are, why the certificate exists, and why testing is more than finding bugs — the first note in a series that compares the syllabus with real QA work."
+description: "What ISTQB and CTFL are, why the certificate exists, and why testing is more than finding bugs. The first note in a series that compares the syllabus with real QA work."
 publishDate: 2026-10-02
 category: QA
 tags:

@@ -102,6 +102,9 @@ html[data-theme="xp-light"] {
   --xp-stream-soon-bg: #fff8dc;
   --xp-stream-soon-border: #c9a227;
   --xp-stream-soon-text: #6b5710;
+  --xp-stream-active-bg: #e7eefb;
+  --xp-stream-active-border: #245edb;
+  --xp-stream-active-text: #163a78;
 
   --xp-bsod-bg: #0a24a8;
   --xp-bsod-banner-bg: #c0c0c0;
@@ -220,6 +223,9 @@ html[data-theme="xp-dark"] {
   --xp-stream-soon-bg: #3a3520;
   --xp-stream-soon-border: #c9a227;
   --xp-stream-soon-text: #e8d48a;
+  --xp-stream-active-bg: #1c2c4a;
+  --xp-stream-active-border: #6ea2ef;
+  --xp-stream-active-text: #c5dbff;
 
   --xp-bsod-bg: #081c7a;
   --xp-bsod-banner-bg: #c0c0c0;

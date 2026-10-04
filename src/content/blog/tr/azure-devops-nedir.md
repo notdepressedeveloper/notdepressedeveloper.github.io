@@ -20,7 +20,7 @@ Azure DevOps
 
 Merhabalar, bu makalede Microsoft’un [Azure DevOps](https://azure.microsoft.com/en-us/services/devops/) ürününü anlatmaya çalışacağım. Azure DevOps’u anlatmaya başlamadan önce bazı temel kavramların üzerinden geçmek daha doğru olacaktır. Bunlardan ilki olan ‘Yazılım Yaşam Döngüsü’ yle başlayalım.
 
-**SDLC — Yazılım Yaşam Döngüsü**(Software Development Life Cycle (SDLC) — Yazılım Geliştirme Yaşam Döngüsü)  
+**SDLC: Yazılım Yaşam Döngüsü**(Software Development Life Cycle (SDLC): Yazılım Geliştirme Yaşam Döngüsü)  
 Her yazılım projesi şu üç aşamaya sahip olmalıdır: Bunlar projeye göre bazen iç içe bazen ayrıdır.   
 Bunlar:  
 -**Planlama** (Project management)  

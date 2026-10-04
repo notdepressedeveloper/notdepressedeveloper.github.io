@@ -2,6 +2,7 @@
 import XPWindow from "./XPWindow.astro";
 import XPDialog from "./XPDialog.astro";
 import XPButton from "./XPButton.astro";
+import ChromeLogo from "./ChromeLogo.astro";
 import {
   localizedProjects,
   projectDialogId,
@@ -123,6 +124,17 @@ const menu = [
         <XPButton href={projectHref(project.id, locale)} variant="primary">
           {t.projectsPage.open}
         </XPButton>
+        {project.store ? (
+          <XPButton href={project.store} external>
+            <ChromeLogo />
+            {t.projectsPage.store}
+          </XPButton>
+        ) : null}
+        {project.web ? (
+          <XPButton href={project.web} external>
+            {t.projectsPage.web}
+          </XPButton>
+        ) : null}
         {project.github ? (
           <XPButton href={project.github} external>
             GitHub

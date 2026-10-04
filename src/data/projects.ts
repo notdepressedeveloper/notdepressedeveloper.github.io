@@ -10,6 +10,8 @@ export interface Project {
   status: ProjectStatus;
   stack: readonly StackLabel[];
   github?: string;
+  store?: string;
+  web?: string;
 }
 
 export const projects: Project[] = [
@@ -18,12 +20,17 @@ export const projects: Project[] = [
     icon: "🧩",
     status: "Published",
     stack: ["JavaScript", "Chrome Extension APIs", "Local Storage"],
+    store:
+      "https://chromewebstore.google.com/detail/plffemamedgmgknohhefbdomhgnbcbbf",
   },
   {
     id: "mock-data-generator",
     icon: "🧪",
     status: "Active",
     stack: ["JavaScript", "Browser APIs", "Test Data"],
+    store:
+      "https://chromewebstore.google.com/detail/dncchfcbdengdgodhbjmakoaiildjigl",
+    web: "https://sevilayerkan.github.io/DataFill/",
   },
   {
     id: "docker-helper",
@@ -44,6 +51,8 @@ export interface LocalizedProject {
   stack: string[];
   statusLabel: string;
   github?: string;
+  store?: string;
+  web?: string;
 }
 
 export function localizedProjects(locale: Locale): LocalizedProject[] {
@@ -63,6 +72,8 @@ export function localizedProjects(locale: Locale): LocalizedProject[] {
       stack: project.stack.map((item) => messages.stackLabel[item]),
       statusLabel: messages.projectStatus[project.status],
       github: project.github,
+      store: project.store,
+      web: project.web,
     };
   });
 }

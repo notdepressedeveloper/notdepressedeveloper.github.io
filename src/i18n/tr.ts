@@ -28,12 +28,13 @@ export const tr = {
     language: "Bölge ve Dil Seçenekleri",
     online: "Çevrimiçi",
     penguin: "penguin.exe çalışıyor",
+    penguinCaption: "penguin.exe",
     run: "Çalıştır",
   },
   chrome: {
     minimizeTitle: "Küçült",
     minimizeBody:
-      "Bu pencereyi taskbar'a indirmek isterdim. Şimdilik yerinde kalacak — burası hâlâ bir website, yalnızca XP kılığında.",
+      "Bu pencereyi taskbar'a indirmek isterdim. Şimdilik yerinde kalacak. Burası hâlâ bir website, yalnızca XP kılığında.",
     maximizeTitle: "Büyüt",
     maximizeBody:
       "Pencere zaten makul bir yer kaplıyor. Daha fazla alan lazımsa bu düğmeden çok tarayıcının tam ekranı işini görür.",
@@ -61,7 +62,7 @@ export const tr = {
       "Standartlar ve biçimler. Varsayılan dil Türkçe; English bu masanın diğer resmi dili.",
     legend: "Dil",
     enName: "English",
-    enHint: "Aynı odalar, aynı pencereler — metinler İngilizce.",
+    enHint: "Aynı odalar, aynı pencereler. Metinler İngilizce.",
     trName: "Türkçe",
     trHint: "Bu sitenin varsayılan dili.",
     note: "Seçimin bu tarayıcıda hatırlanır. Tema değişmez. Yeniden başlatma yok.",
@@ -85,27 +86,27 @@ export const tr = {
     allNotes: "Tüm yazılar",
   },
   home: {
-    welcomeTitle: "Sevilay'ın sitesine hoş geldiniz",
-    eyebrow: "Merhaba, ben Sevilay 👋",
-    headline: "Test eden, otomasyon yazan ve bir şeyler geliştiren QA Engineer.",
-    metaTitle:
-      "Sevilay Erkan — Test eden, otomasyon yazan ve bir şeyler geliştiren QA Engineer.",
+    welcomeTitle: "notdepressed.dev'e hoş geldin",
+    eyebrow: "Selam, ben notDepresseDeveloper 👋",
+    headline:
+      "QA yapıyorum, küçük şeyler geliştiriyorum,\nbazen de bunları yayında yapıyorum.",
+    metaTitle: "notDepresseDeveloper: kod, QA, side project ve yayın.",
     metaDescription:
-      "QA, test automation, API testing, side project'ler ve teknik notlar için kişisel mühendislik sitesi.",
+      "Kod, QA, side project, yayın ve arada görünen bir penguen için yayıncı sitesi.",
     description:
-      "QA, test automation ve API testing üzerine çalışıyorum. Arada işimi kolaylaştıracak küçük araçlar da geliştiriyorum.",
-    viewProjects: "Projelerimi keşfedin",
-    readBlog: "Tüm yazılar",
-    aboutRegion: "Hakkımda",
+      "API testing, automation, browser extension’lar ve\naklıma takılan side project’ler.\nBazen her şey düzgün gider, bazen debug yayınına dönüşür.",
+    viewProjects: "Projeler",
+    readBlog: "Yazılar",
+    aboutRegion: "notDepresseDeveloper hakkında",
     projectsRegion: "Öne çıkan projeler",
     notesRegion: "Son yazılar",
     systemTitle: "Sistem Özellikleri",
     registeredTo: "Kayıtlı kullanıcı:",
-    role: "QA Engineer",
+    role: "QA Engineer • Streamer",
     installed: "Yüklü bileşenler",
-    extraSkill: "Küçük, işe yarar araçlar",
+    extraSkill: "Yayınlar & Side Projects",
     aboutBlurb:
-      "Yazılım kalitesi, işe yarayan automation ve test sırasında çıkan gerçek sorunları çözen küçük tool'lar üzerine çalışıyorum.",
+      "QA ve test automation üzerine çalışıyorum.\nTekrar eden işleri otomatikleştirmeyi, küçük tool’lar\ngeliştirmeyi ve işin teknik tarafını kurcalamayı seviyorum.\n\nBunların bir kısmını da yayında yapıyorum.\n\npenguin.exe her zamanki gibi çalışıyor.",
     moreAbout: "Hakkımda",
   },
   notes: {
@@ -119,8 +120,8 @@ export const tr = {
     englishOnly:
       "Bu notlar şimdilik İngilizce. Birini açınca English sayfasına geçersiniz.",
     intro:
-      "Test automation, API testing ve bir iş akışı yoluma çıktığında yazdığım kısa notlar.",
-    address: "C:\\Sevilay\\Engineering Notes",
+      "Test automation, API testing ve bir iş akışı ya da yayın yoluma çıktığında yazdığım kısa notlar.",
+    address: "C:\\notDepresseDev\\Engineering Notes",
     draft: "Taslak",
     alsoIn: "Diğer dil",
     originallyMedium: "İlk olarak Medium'da yayımlandı",
@@ -130,15 +131,15 @@ export const tr = {
     minutes: "{n} dk okuma",
     back: "Yazılara dön",
     metaDescription:
-      "Test automation, API testing ve yol üzerinde yazdığım küçük araçlar üzerine notlar.",
+      "Test automation, API'ler, side project'ler ve yayında başlayan işler üzerine notlar.",
   },
   projectsPage: {
     title: "Projeler",
     metaDescription:
       "Test automation, API'ler ve küçük developer iş akışları etrafındaki side project'ler ve araçlar.",
     windowTitle: "Projelerim",
-    explorerTitle: "C:\\Sevilay\\Projects",
-    eyebrow: "C:\\Sevilay\\Projects",
+    explorerTitle: "C:\\notDepresseDev\\Projects",
+    eyebrow: "C:\\notDepresseDev\\Projects",
     heading: "Yaptığım, test ettiğim ve denediğim işler.",
     intro:
       "Teknoloji yolculuğum boyunca farklı alanlarda deneyim kazandım. Burada duranlar genelde gerçek bir sıkıntıdan çıkan side project'ler: test datasından bookmark karmaşasına, Docker işlerinden developer tool'lara.",
@@ -149,6 +150,8 @@ export const tr = {
     stack: "Stack",
     technologies: "Teknolojiler",
     ask: "Bu proje hakkında yazın",
+    store: "Store",
+    web: "Web",
     open: "Proje detayları",
     properties: "{name} Özellikleri",
   },
@@ -202,129 +205,66 @@ export const tr = {
   about: {
     title: "Hakkımda",
     metaDescription:
-      "2023'ten beri QA Engineer — API testing, test automation, DevOps geçmişi ve herkese açık side project'ler.",
-    eyebrow: "Sistem Özellikleri",
+      "QA, kod, side project'ler ve yayın sırasında içine düştüğümüz teknik rabbit hole'lar.",
+    eyebrow: "C:\\notDepresseDev\\About",
     heading: "{name}",
-    p1: "Profesyonel olarak QA'ya 2023'te geçtim. Ondan önce DevOps tarafında da çalıştım; bu yüzden UI'ın arkasında olanlar hâlâ umurumda: API'ler, pipeline'lar, loglar ve fail eden bir request'in o garip ortası.",
-    p2: "Bir ekipte ilk ya da tek QA olduğum oldu. Yani yalnızca case koşmak değil, nasıl test edeceğimizi kurmak. Günlük iş API testing, test tasarımı, automation, debug, dokümantasyon ve CI/CD tarafındaki kalite işi. Yanda da küçük developer tool'lar yazıp işe yarayan kısımlarını paylaşıyorum.",
-    pathTitle: "Teknoloji yolculuğum",
-    controlTitle: "Denetim Masası",
-    valuesHeading: "Çalışırken önemsediğim şeyler",
-    valuesIntro:
-      "Yüklü tercihler. Manifesto değil — QA ve automation işinde dönüp durduğum noktalar.",
-    skillsTitle: "Yüklü yazılımlar",
-    skillsHeading: "Kullandığım teknolojiler",
-    skillsIntro:
-      "Gerçekten kullandığım tool'lar. Yüzde çubuğu yok; o kısmı uydurmam.",
-    viewProjects: "Projelerimi keşfedin",
-    readNotes: "Tüm yazılar",
-    contactMe: "Benimle iletişime geçin",
-    timeline: [
-      {
-        period: "2022",
-        title: "DevOps / altyapı",
-        detail:
-          "Docker, OpenStack, CI/CD ve gerçek sistemlerin etrafında küçük Python araçları.",
-      },
-      {
-        period: "2023",
-        title: "QA'ya geçiş",
-        detail:
-          "Kalite tarafına ilk / tek QA olarak geçtim. Ekibin nasıl test edeceğini kurmaya yardım ettim.",
-      },
-      {
-        period: "2023–şimdi",
-        title: "QA engineering",
-        detail:
-          "API testing, test tasarımı, automation, debug, dokümantasyon ve CI/CD kalite işi.",
-      },
-      {
-        period: "Side project'ler",
-        title: "Araçlar ve denemeler",
-        detail:
-          "Browser extension'lar, developer tool'lar ve o hafta test ederken çıkan sürtünme neyse.",
-      },
+    intro:
+      "QA, kod, side project'ler ve yayın sırasında içine düştüğümüz teknik rabbit hole'lar.",
+    profileTitle: "Sistem Özellikleri",
+    registeredTo: "Kayıtlı kullanıcı",
+    role: "QA / yayıncı",
+    fields: [
+      { label: "Kullanıcı", value: "notDepresseDeveloper" },
+      { label: "Takma ad", value: "notDepresseDev" },
+      { label: "Makine", value: "notdepressed.dev" },
+      { label: "Rol", value: "QA, kod, yayın" },
+      { label: "Açık olan", value: "API, automation, side project" },
+      { label: "Canlı", value: "Twitch, Kick" },
     ],
-    values: [
+    lanes: [
       {
-        title: "Quality engineering",
-        detail:
-          "Happy path'in screenshot'ını biriktirmek değil, işe yarayan failure'ları bulmak.",
-      },
-      {
-        title: "İşe yarayan automation",
-        detail:
-          "Zaman kazandıran check'leri otomatikleştiririm. Geri kalanına dokunmam.",
-      },
-      {
-        title: "Developer experience",
-        detail:
-          "Bir test ya da tool çalıştırması acıysa kimse çalıştırmaz. Bunu ciddiye alırım.",
-      },
-      {
-        title: "Anlaşılır dokümantasyon",
-        detail:
-          "Başka bir engineer'ın takip edebileceği kısa bir not, zekice bir internal wiki'den iyidir.",
-      },
-      {
-        title: "Küçük, işe yarar araçlar",
-        detail:
-          "Side project'lerimin çoğu, test sırasında tekrarlayan bir sıkıntıdan çıkar.",
-      },
-      {
-        title: "Learning in public",
-        detail:
-          "Gerçekten ilginçse yazarım, yayınlarım ya da bir nota çeviririm.",
-      },
-      {
-        title: "Açık kaynak / topluluk",
-        detail:
-          "Yeniden kullanılabilir kısımları paylaşırım. Gerisini dürüst ve bitmemiş bırakırım.",
-      },
-    ],
-    skillGroups: [
-      {
-        title: "Testing",
+        title: "Kur",
         items: [
-          "Playwright",
-          "Cypress",
-          "Selenium",
-          "Postman",
-          "API Testing",
-          "BDD",
+          "Yayında bazen sıfırdan bir şey geliştiriyorum, bazen de günlük işlerde tekrar eden bir şeyi otomatikleştirmek için küçük bir tool yazıyorum.",
+          "Browser extension, script, automation ya da o gün aklıma takılan başka bir side project olabilir.",
+          "Güzel bir şeye dönüşürse repo olur; bazen de sadece yayında kalır."
         ],
       },
       {
-        title: "Engineering",
+        title: "Boz",
         items: [
-          "JavaScript / TypeScript",
-          "Python",
-          "Docker",
-          "Linux",
-          "CI/CD",
-          "Git",
+          "QA tarafı burada devreye giriyor. API’leri, garip edge case’leri ve “buraya kimse basmaz” denilen yerleri kurcalıyorum.",
+          "Bir şey fail ediyorsa sadece fail olduğunu değil, neden fail ettiğini de anlamaya çalışıyorum.",
+          "Mümkünse tekrar eden kontrolleri de otomatikleştiriyorum."
         ],
       },
       {
-        title: "Observability / workflow",
-        items: ["Grafana", "Jenkins", "Jira / Xray", "Kafka logs"],
+        title: "Anlat",
+        items: [
+          "Mümkünse tekrar eden kontrolleri de otomatikleştiriyorum.",
+          "Bug ilginçse yayın konusu oluyor; debug sırasında chat de sürece dahil oluyor.",
+          "Bazen kod konuşuyoruz, bazen QA, bazen de yazılım sektörünün garipliklerini.",
+        ],
       },
     ],
+    linksTitle: "Ağ Bağlantılarım",
+    penguinStatus: "Çalışıyor",
+    penguinLine: "Bu masadaki en stabil process. Hâlâ balık istiyor.",
   },
   streams: {
-    title: "Building in public",
+    title: "Yayınlar",
     metaDescription:
-      "Yayınlarda genelde test automation, side project'ler ve o sırada uğraştığım teknik şeyler üzerine çalışıyorum.",
-    eyebrow: "C:\\Sevilay\\Streams",
+      "Canlı kod, QA, side project ve chat. Twitch: notDepresseDeveloper. Kick: notDepresseDev.",
+    eyebrow: "C:\\notDepresseDev\\Streams",
     intro:
-      "Yayınlarda genelde test automation, side project'ler ve o sırada uğraştığım teknik şeyler üzerine çalışıyorum. Bu bir eğlence kanalı değil; yüksek sesle düşünmek için.",
+      "Yayında bir şeyler kuruyorum, bozuyorum ve nedenini anlatıyorum: test automation, side project'ler, debug ve ara sıra 'bu neden çalıştı'. Twitch'te notDepresseDeveloper, Kick'te notDepresseDev.",
     recent: "Son yayınlar",
-    usual: "Genelde ne yayınlarım",
+    usual: "Yayında genelde ne olur",
     usualIntro:
-      "Tipik bir oturum böyle durur. Konu oturursa yazıya da döner; o zaman Mühendislik notlarına düşer.",
-    toNotes: "Yayından yazıya",
+      "Normal bir yayın bunlardan birine benzer. Konu chat'ten sağ çıkarsa nota da dönebilir.",
+    toNotes: "Yayından nota",
     toNotesBody:
-      "Bazı yayınlar kasten dağınık kalır. Netleşenler blog yazısı olur: Playwright framework yapısı, API check'leri ya da küçük bir tool'un hikâyesi.",
+      "Bazı yayınlar dağınık kalır. Maksat o. Netleşenler nota düşer: bir Playwright düzeni, bir API check'i ya da şikayet olarak başlayan küçük bir tool.",
     readNotes: "Tüm yazılar",
     watch: "Nerede yayınlarım",
     twitch: "Twitch",
@@ -336,21 +276,30 @@ export const tr = {
     live: "Canlı",
     archived: "Arşiv",
     planned: "Planlandı",
+    active: "Aktif",
     topics: [
       "Test automation",
       "Side project'ler",
-      "Build in public",
-      "Debug",
-      "Öğrenme oturumları",
+      "Canlı debug",
+      "Sıradaki bug'ı chat seçer",
+      "penguin.exe cameo'su",
     ],
     sessions: [
       {
-        title: "Building a Playwright Framework From Scratch",
-        category: "QA Automation",
+        title: "ISTQB vs Gerçek Hayat",
+        category: "QA",
         description:
-          "Klasör düzeni, fixture'lar ve bir Playwright suite'inin kopyala-yapıştır login testlerine dönmesini engelleyen kurallar.",
-        date: "Eyl 2026",
-        status: "Archived",
+          "CTFL syllabus'u gerçek QA işinin yanında. İlk yayın: ISTQB ve CTFL nedir, test sadece bug bulmak mıdır.",
+        date: "Eki 2026",
+        status: "Active",
+      },
+      {
+        title: "Portfolio website tasarımı",
+        category: "Web",
+        description:
+          "Bu site. XP pencereleri, iki tema, Türkçe ve İngilizce aynı odalar.",
+        date: "Eki 2026",
+        status: "Active",
       },
       {
         title: "Building a Mock Data Generator",
@@ -361,10 +310,10 @@ export const tr = {
         status: "Archived",
       },
       {
-        title: "Can You Break It?",
-        category: "Software Testing",
+        title: "Building a Playwright Framework From Scratch",
+        category: "QA Automation",
         description:
-          "Exploratory testing için planlanan bir oturum: tuhaf yolu bul, sonra nasıl raporlayacağını konuş.",
+          "Klasör düzeni, fixture'lar ve bir Playwright suite'inin kopyala-yapıştır login testlerine dönmesini engelleyen kurallar.",
         date: "TBA",
         status: "Planned",
       },
@@ -373,30 +322,30 @@ export const tr = {
   contact: {
     title: "İletişim",
     metaDescription:
-      "QA, test automation, developer tool'lar veya bir proje için konuşalım — e-posta, GitHub, LinkedIn veya Medium.",
+      "Twitch, Kick ve Medium. Ya da bug bekleyebiliyorsa e-posta.",
     eyebrow: "Ağ bağlantıları",
     heading:
-      "QA, test automation veya üzerinde çalıştığınız bir proje hakkında konuşmak ister misiniz?",
+      "Chat'e uğramak, bir bug konuşmak ya da bir side project'e bakmak ister misin?",
     intro:
-      "Form yok, ticket kuyruğu yok. Aşağıdan bir kanal seçin — e-posta, GitHub, LinkedIn veya Medium.",
+      "Form yok, ticket kuyruğu yok. Twitch ve Kick canlı olanlar. Medium daha sakin olan.",
     controlTitle: "Denetim Masası",
     availabilityTitle: "Uygunluk",
     availability:
-      "QA engineering, automation, developer tooling ve üzerine konuşulacak projeler için açığım.",
+      "Yayın, QA muhabbeti, side project ve garip bir bug'la başlayan mesajlar için buralardayım.",
     pending: "Link henüz eklenmedi",
     newTab: "(yeni sekmede açılır)",
     email: "E-posta",
+    twitch: "Twitch",
+    kick: "Kick",
     github: "GitHub",
-    linkedin: "LinkedIn",
     medium: "Medium",
     homeTitle: "İletişim",
     homeEyebrow: "Bağlantı açık",
-    homeHeading:
-      "QA, automation veya yaptığınız bir şey hakkında konuşmak ister misiniz?",
+    homeHeading: "Bir şey konuşmak istersen buradayım.",
     homeBody:
-      "Mühendislik sohbetleri, proje fikirleri veya işbirliği için yazın.",
-    emailMe: "E-posta gönderin",
-    contactPage: "İletişime geçin",
+      "QA, automation, side project’ler veya yayınlarla ilgili\nyazabilirsin.\n\nTwitch ve Kick’te chat açık.\nDaha uzun bir şey için e-posta da olur.",
+    emailMe: "E-posta",
+    contactPage: "İletişim",
   },
   taskManager: {
     title: "Windows Görev Yöneticisi",
@@ -408,17 +357,17 @@ export const tr = {
     cpu: "CPU kullanımı: muhtemelen idare eder",
     applications: "Uygulamalar",
     applicationsBody:
-      "Zaten Uygulamalar'a bakıyorsunuz. Diğer sekmeler çoğunlukla XP havası için — yine de söyleyecek nazik bir şeyleri var.",
+      "Zaten Uygulamalar'a bakıyorsunuz. Diğer sekmeler çoğunlukla XP havası için. Yine de söyleyecek nazik bir şeyleri var.",
     processesTab: "İşlemler",
     processesBody:
-      "Birkaç şey çalışıyor: bu site, bir avuç fikir ve penguin.exe. Sonuncusu oldukça uslu.",
+      "Birkaç şey çalışıyor: bu site, bir yayın fikri ve penguin.exe. Sonuncusu terfi bekliyor.",
     performance: "Performans",
     performanceBody:
       "CPU sakin. Kernel panic yok; birkaç bej pencere ve yeşil bir tepe.",
     tasks: [
-      "Kişisel siteyi kurmak",
-      "QA / automation denemeleri",
-      "Mühendislik notları yazmak",
+      "Birazdan yayında, ya da çoktan canlı",
+      "QA / side project denemeleri",
+      "Yayından sonra not yazmak",
       "Fazla sayıda tarayıcı sekmesi",
     ],
   },
@@ -461,21 +410,21 @@ export const tr = {
   },
   errors: {
     title: "Sayfa bulunamadı",
-    description: "Bu masaüstünde böyle bir sayfa yok.",
+    description: "Bu sayfa masaüstünden kaçmış.",
     skipToHome: "Ana sayfa bağlantısına geç",
-    banner: "sevilayerkan.dev",
+    banner: "notdepressed.dev",
     heading: "PAGE_NOT_FOUND",
     message:
       "İstediğin pencere bu masaüstünde yok. Yol silinmiş olabilir, ya da hiç olmamış da olabilir.",
     technicalHeading: "Teknik bilgi",
     stop: "*** STOP: 0x00000404",
-    technical: "*** PAGE_NOT_FOUND — bu yol hiçbir pencereyle eşleşmedi.",
+    technical: "*** PAGE_NOT_FOUND. Bu yol hiçbir pencereyle eşleşmedi.",
     recovery:
-      "penguin.exe sessizce toparlanmayı deniyor. İstersen ana sayfaya da dönebilirsin.",
+      "penguin.exe çoktan bakıyor. İstersen direkt ana sayfaya da dönebilirsin.",
     home: "Ana sayfaya dön",
     penguinOpen: "penguin.exe mesajını göster",
     penguinBody:
-      "penguin.exe hâlâ çalışıyor. Kayıp sayfa onun suçu değil.",
+      "penguin.exe hâlâ çalışıyor. Kayıp sayfa onun suçu değil. Balık isterdi ama o ayrı bir ticket.",
   },
   run: {
     title: "Çalıştır",
@@ -485,7 +434,7 @@ export const tr = {
     run: "Çalıştır",
     helpTitle: "Kullanılabilir komutlar",
     help:
-      "home, projects, blog, about, streams, contact, github, linkedin, help",
+      "home, projects, blog, about, streams, contact, twitch, kick, github, medium, help",
     unknown:
       "Windows '{cmd}' öğesini bulamıyor. Adı doğru yazdığınızdan emin olun, sonra yeniden deneyin.",
     missingLink:
@@ -499,9 +448,9 @@ export const tr = {
     banner: "penguin.exe  [Version 0.1]\nKomut listesi için help yazın.",
     help: "help  whoami  projects  blog  about  streams  contact  clear  date  penguin  exit",
     whoami:
-      "Sevilay Erkan — test eden, otomasyon yazan ve bir şeyler geliştiren QA Engineer.",
+      "notDepresseDeveloper. Kod, QA, side project ve yayın. penguin.exe de ekipte.",
     penguin:
-      "penguin.exe zaten tray'de çalışıyor. Gizli konsolu buldun. Penguenler güvende.",
+      "penguin.exe zaten tray'de ve bu sitede biraz daha görünür. Gizli konsolu buldun. Balığa dokunulmadı.",
     notFound:
       "'{cmd}' iç veya dış komut, çalıştırılabilir program veya toplu iş dosyası olarak tanınmıyor.",
   },

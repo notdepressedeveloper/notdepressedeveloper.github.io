@@ -2,10 +2,7 @@
 import type { GetStaticPaths } from "astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import XPWindow from "../../components/xp/XPWindow.astro";
-import {
-  isConfigured,
-  professionalLinks,
-} from "../../config/site";
+import { contactLinks, isConfigured } from "../../config/site";
 import { isLocale, localeStaticPaths, ui } from "../../i18n";
 
 export const getStaticPaths = (() => localeStaticPaths()) satisfies GetStaticPaths;
@@ -13,17 +10,20 @@ export const getStaticPaths = (() => localeStaticPaths()) satisfies GetStaticPat
 const lang = isLocale(Astro.params.lang) ? Astro.params.lang : "en";
 const t = ui(lang).contact;
 
-const connections = professionalLinks().map((item) => ({
+const linkIcons = {
+  email: "✉",
+  twitch: "Tw",
+  kick: "Kk",
+  github: "</>",
+  medium: "Md",
+} as const;
+
+const connections = contactLinks()
+  .filter((item) => item.key !== "github")
+  .map((item) => ({
   ...item,
   label: t[item.key],
-  icon:
-    item.key === "email"
-      ? "✉"
-      : item.key === "github"
-        ? "</>"
-        : item.key === "linkedin"
-          ? "in"
-          : "Md",
+  icon: linkIcons[item.key],
 }));
 ---
 

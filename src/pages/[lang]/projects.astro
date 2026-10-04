@@ -3,6 +3,7 @@ import type { GetStaticPaths } from "astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import XPWindow from "../../components/xp/XPWindow.astro";
 import XPButton from "../../components/xp/XPButton.astro";
+import ChromeLogo from "../../components/xp/ChromeLogo.astro";
 import { localizedProjects } from "../../data/projects";
 import {
   isLocale,
@@ -68,6 +69,17 @@ const projects = localizedProjects(lang);
                 </div>
 
                 <div class="project-detail__actions">
+                  {project.store ? (
+                    <XPButton href={project.store} external>
+                      <ChromeLogo />
+                      {t.projectsPage.store}
+                    </XPButton>
+                  ) : null}
+                  {project.web ? (
+                    <XPButton href={project.web} external>
+                      {t.projectsPage.web}
+                    </XPButton>
+                  ) : null}
                   <XPButton href={localizeHref(lang, "/contact")}>
                     {t.projectsPage.ask}
                   </XPButton>
@@ -164,6 +176,9 @@ const projects = localizedProjects(lang);
   }
 
   .project-detail__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
     margin-top: 24px;
   }
 

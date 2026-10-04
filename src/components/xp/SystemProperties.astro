@@ -24,7 +24,7 @@ const skills = [
     <div class="system-properties__identity">
       <div class="system-properties__monitor" aria-hidden="true">
         <div class="system-properties__screen">
-          <span>QA</span>
+          <span>🐧</span>
         </div>
         <div class="system-properties__stand"></div>
       </div>
@@ -147,7 +147,7 @@ const skills = [
 
   .system-properties h2 {
     margin: 0;
-    font-size: 24px;
+    font-size: clamp(18px, 2.1vw, 22px);
     overflow-wrap: anywhere;
   }
 
@@ -222,6 +222,7 @@ const skills = [
     margin: 0;
     color: var(--xp-muted-text);
     line-height: 1.6;
+    white-space: pre-line;
   }
 
   @media (max-width: 760px) {

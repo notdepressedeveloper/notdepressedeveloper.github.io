@@ -88,6 +88,13 @@ const {
     background: linear-gradient(to bottom, var(--xp-control-close-top), var(--xp-control-close-bottom));
   }
 
+  @media (max-width: 640px) {
+    .window-controls__btn {
+      width: 28px;
+      height: 28px;
+    }
+  }
+
   .window-controls__btn:focus-visible {
     outline: 2px solid var(--xp-focus-on-blue);
     outline-offset: 1px;

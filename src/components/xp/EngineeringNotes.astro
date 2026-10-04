@@ -86,9 +86,12 @@ const posts = await getLatestPosts(3, locale);
     min-width: 0;
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 8px;
     color: var(--xp-link);
     font-weight: 700;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
   }
 
   .notes__footer {
@@ -103,22 +106,20 @@ const posts = await getLatestPosts(3, locale);
   }
 
   @media (max-width: 680px) {
-    .notes {
-      margin: -18px;
-    }
-
     .notes__toolbar {
       display: none;
     }
 
     .notes__row {
       grid-template-columns: 1fr;
-      gap: 6px;
+      gap: 4px;
+      min-height: 44px;
     }
 
     .notes__row > span:not(.notes__title) {
       color: var(--xp-muted-text);
-      font-size: 12px;
+      font-size: 13px;
+      overflow-wrap: anywhere;
     }
 
     .notes__footer {
@@ -128,6 +129,12 @@ const posts = await getLatestPosts(3, locale);
 
     .notes__footer :global(.xp-button) {
       width: 100%;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .notes {
+      margin: -12px;
     }
   }
 </style>

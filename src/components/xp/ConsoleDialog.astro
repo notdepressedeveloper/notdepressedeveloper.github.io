@@ -121,6 +121,16 @@ const t = ui(getLocaleFromPath(Astro.url.pathname));
     }
   }
 
+  @media (max-width: 640px), (max-height: 520px) {
+    .xp-console__app {
+      grid-template-rows: minmax(96px, 32dvh) auto;
+    }
+
+    .xp-console__log {
+      min-height: 96px;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .xp-console__input {
       animation: none;

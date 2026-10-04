@@ -157,6 +157,48 @@ export const tr = {
     Active: "Aktif",
     "Archive / Case Study": "Arşiv / vaka çalışması",
   },
+  projectCopy: {
+    "last-bookmark-bender": {
+      title: "The Last Bookmark Bender",
+      type: "Chrome eklentisi",
+      summary:
+        "Sonra bakmak için bookmark biriktirenler için küçük bir verimlilik deneyi.",
+      problem:
+        "Bookmark'lar çabuk birikir ve kimsenin geri dönmediği bir link mezarlığına dönüşür.",
+      built:
+        "Bookmark biriktirmeyi daha bilinçli hale getiren bir Chrome eklentisi.",
+    },
+    "mock-data-generator": {
+      title: "Mock Veri Üreteci",
+      type: "Geliştirici aracı",
+      summary:
+        "İsim, telefon, IBAN ve adres gibi mock metin verisi üreten bir araç.",
+      problem:
+        "Test verisini elle hazırlamak tekrar eder; QA ve geliştirme akışını yavaşlatır.",
+      built:
+        "Test verisini hızlı üretmek için bir tarayıcı eklentisi ve web odaklı yardımcı.",
+    },
+    "docker-helper": {
+      title: "Docker Yardımcısı",
+      type: "DevOps aracı",
+      summary:
+        "Docker ve DevOps araçlarıyla çalışırken ortaya çıkan küçük bir yardımcı proje.",
+      problem:
+        "Konteynerle ilgili sık işler, öğrenirken ve debug ederken tekrar etmeye başlar.",
+      built:
+        "Tekrarlayan Docker işlemlerini sadeleştirmek için düşünülmüş bir yardımcı araç.",
+    },
+  },
+  stackLabel: {
+    JavaScript: "JavaScript",
+    "Chrome Extension APIs": "Chrome Extension APIs",
+    "Local Storage": "Local Storage",
+    "Browser APIs": "Browser APIs",
+    "Test Data": "Test verisi",
+    Python: "Python",
+    Docker: "Docker",
+    CLI: "CLI",
+  },
   about: {
     title: "Hakkımda",
     metaDescription:

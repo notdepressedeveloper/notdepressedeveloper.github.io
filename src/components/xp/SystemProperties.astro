@@ -148,6 +148,7 @@ const skills = [
   .system-properties h2 {
     margin: 0;
     font-size: 24px;
+    overflow-wrap: anywhere;
   }
 
   .system-properties__role {
@@ -169,13 +170,15 @@ const skills = [
   }
 
   .system-properties__group h3 {
-    width: max-content;
+    width: fit-content;
+    max-width: calc(100% - 12px);
     margin: -28px 0 12px 4px;
     padding: 0 6px;
     background: var(--xp-content-bg);
     color: var(--xp-caption);
     font-size: 14px;
     font-weight: 700;
+    overflow-wrap: anywhere;
   }
 
   .system-properties ul {
@@ -243,11 +246,11 @@ const skills = [
   @media (max-width: 480px) {
     .system-properties__identity {
       grid-template-columns: 1fr;
-      padding: 22px 20px;
+      padding: 16px;
     }
 
     .system-properties__details {
-      padding: 20px 16px;
+      padding: 16px 12px;
     }
 
     .system-properties__group {

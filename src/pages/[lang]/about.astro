@@ -250,12 +250,14 @@ const about = t.about;
   }
 
   .skills__group h3 {
-    width: max-content;
+    width: fit-content;
+    max-width: calc(100% - 12px);
     margin: -28px 0 12px 2px;
     padding: 0 6px;
     background: var(--xp-content-bg);
     color: var(--xp-caption);
     font-size: 14px;
+    overflow-wrap: anywhere;
   }
 
   .skills__group ul {
@@ -302,6 +304,14 @@ const about = t.about;
 
     .about-cta :global(.xp-button) {
       width: 100%;
+    }
+
+    .skills__group {
+      padding: 16px 12px 12px;
+    }
+
+    .values__list li {
+      padding: 10px;
     }
   }
 </style>

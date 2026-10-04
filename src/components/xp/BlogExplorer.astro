@@ -141,7 +141,8 @@ const hasForeignPosts = posts.some((post) => postLocale(post) !== locale);
   }
 
   .explorer__toolbar button {
-    padding: 0;
+    min-height: 28px;
+    padding: 4px 6px;
     border: 0;
     background: none;
     color: inherit;
@@ -286,6 +287,8 @@ const hasForeignPosts = posts.some((post) => postLocale(post) !== locale);
     gap: 8px;
     color: var(--xp-link);
     font-weight: 700;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
   }
 
   .notes__draft {
@@ -335,31 +338,60 @@ const hasForeignPosts = posts.some((post) => postLocale(post) !== locale);
   }
 
   @media (max-width: 720px) {
+    .explorer__toolbar {
+      flex-wrap: wrap;
+      gap: 0 4px;
+      padding: 2px 6px;
+    }
+
+    .explorer__toolbar button {
+      min-height: 40px;
+      padding: 8px 10px;
+    }
+
     .notes__toolbar {
       display: none;
     }
 
     .notes__row {
       grid-template-columns: 1fr;
-      gap: 6px;
+      gap: 4px;
+      min-height: 44px;
+      padding: 12px;
     }
 
     .notes__row > span:not(.notes__title) {
       color: var(--xp-muted-text);
-      font-size: 12px;
+      font-size: 13px;
       white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
+    .notes__tags {
+      overflow: visible;
+      text-overflow: unset;
+      white-space: normal;
+    }
+
+    .explorer__intro {
+      padding: 14px 12px 12px;
+    }
+
+    .explorer__statusbar {
+      flex-wrap: wrap;
     }
   }
 
-  @media (max-width: 560px) {
+  @media (max-width: 640px) {
     .explorer {
-      margin: -18px;
+      margin: -12px;
     }
 
-    .explorer__toolbar {
-      overflow-x: auto;
-      gap: 14px;
-      white-space: nowrap;
+    .explorer__address {
+      grid-template-columns: 1fr;
+      gap: 4px;
+      align-items: stretch;
+      padding: 8px;
     }
   }
 </style>

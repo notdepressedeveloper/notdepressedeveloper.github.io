@@ -300,9 +300,37 @@ const counterpart = translations.find((entry) => postLocale(entry) !== lang);
     color: var(--xp-link);
   }
 
+  .post__body :global(img) {
+    height: auto;
+  }
+
+  .post__body :global(pre) {
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 12px;
+    border: 1px solid var(--xp-rule);
+    background: var(--xp-code-bg);
+    font-size: 0.86em;
+    line-height: 1.5;
+  }
+
   .post__actions {
     margin-top: 28px;
     padding-top: 18px;
     border-top: 1px solid var(--xp-rule);
+  }
+
+  @media (max-width: 640px) {
+    .post__description {
+      font-size: 16px;
+    }
+
+    .post__body {
+      font-size: 16px;
+    }
+
+    .post__actions :global(.xp-button) {
+      width: 100%;
+    }
   }
 </style>

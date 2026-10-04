@@ -53,17 +53,24 @@ const t = ui(locale);
       {locale.toUpperCase()}
     </button>
     <PenguinStatus label={t.taskbar.penguin} />
-    <span>{t.taskbar.online}</span>
+    <span class="xp-taskbar__online">{t.taskbar.online}</span>
   </div>
 </footer>
 
 <style>
   .xp-taskbar {
-    min-height: 42px;
+    position: fixed;
+    z-index: var(--xp-z-taskbar);
+    right: 0;
+    bottom: 0;
+    left: 0;
+    box-sizing: content-box;
+    min-height: var(--xp-taskbar-height);
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
     align-items: center;
-    margin-top: 34px;
+    margin-top: 0;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
     border-top: 1px solid var(--xp-taskbar-edge);
     background:
       linear-gradient(
@@ -129,6 +136,20 @@ const t = ui(locale);
     padding: 0 12px;
     background: var(--xp-tray-bg);
     border-left: 1px solid var(--xp-tray-border);
+  }
+
+  .xp-taskbar__display,
+  .xp-taskbar__run,
+  .xp-taskbar__locale,
+  .xp-taskbar :global(.penguin-status) {
+    flex-shrink: 0;
+  }
+
+  .xp-taskbar__online {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
   .xp-taskbar__display {
@@ -199,18 +220,39 @@ const t = ui(locale);
     outline-offset: 1px;
   }
 
-  @media (max-width: 560px) {
+  @media (max-width: 720px) {
     .xp-taskbar {
-      grid-template-columns: auto 1fr;
+      grid-template-columns: auto minmax(0, 1fr);
     }
 
     .xp-taskbar__active {
       display: none;
     }
 
+    .xp-taskbar__start {
+      padding-inline: 10px 12px;
+    }
+
     .xp-taskbar__tray {
+      min-width: 0;
       justify-self: stretch;
       justify-content: flex-end;
+      gap: 4px;
+      padding-inline: 8px;
+    }
+
+    .xp-taskbar__display,
+    .xp-taskbar__run,
+    .xp-taskbar__locale {
+      min-width: 32px;
+      min-height: 32px;
+      height: 32px;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .xp-taskbar__online {
+      display: none;
     }
   }
 </style>

@@ -120,7 +120,10 @@ const localePathsJson = localeHrefs ? JSON.stringify(localeHrefs) : undefined;
           theme === "xp-dark" ? "dark" : "light";
       })();
     </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
     <meta name="description" content={description} />
     {robots ? <meta name="robots" content={robots} /> : null}
     <meta
@@ -212,8 +215,10 @@ const localePathsJson = localeHrefs ? JSON.stringify(localeHrefs) : undefined;
             {t.meta.skipToContent}
           </a>
 
-          <div class="site-container">
-            <XPNav />
+          <div class="site-top">
+            <div class="site-container">
+              <XPNav />
+            </div>
           </div>
 
           <main id="main-content">
@@ -239,12 +244,28 @@ const localePathsJson = localeHrefs ? JSON.stringify(localeHrefs) : undefined;
 <style>
   .site-shell {
     min-height: 100vh;
-    padding-top: 20px;
+    min-height: 100dvh;
+    padding-bottom: calc(
+      var(--xp-taskbar-height) + env(safe-area-inset-bottom, 0px)
+    );
+  }
+
+  .site-top {
+    position: sticky;
+    top: 0;
+    z-index: var(--xp-z-nav);
+    padding-top: max(12px, env(safe-area-inset-top, 0px));
+    background: linear-gradient(
+      to bottom,
+      var(--xp-desktop-top) 0,
+      var(--xp-desktop-top) max(12px, env(safe-area-inset-top, 0px)),
+      transparent max(12px, env(safe-area-inset-top, 0px))
+    );
   }
 
   @media (max-width: 640px) {
-    .site-shell {
-      padding-top: 10px;
+    .site-top {
+      padding-top: max(8px, env(safe-area-inset-top, 0px));
     }
   }
 </style>

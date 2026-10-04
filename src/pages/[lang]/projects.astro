@@ -3,7 +3,7 @@ import type { GetStaticPaths } from "astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import XPWindow from "../../components/xp/XPWindow.astro";
 import XPButton from "../../components/xp/XPButton.astro";
-import { projects } from "../../data/projects";
+import { localizedProjects } from "../../data/projects";
 import {
   isLocale,
   localeStaticPaths,
@@ -15,6 +15,7 @@ export const getStaticPaths = (() => localeStaticPaths()) satisfies GetStaticPat
 
 const lang = isLocale(Astro.params.lang) ? Astro.params.lang : "en";
 const t = ui(lang);
+const projects = localizedProjects(lang);
 ---
 
 <BaseLayout
@@ -39,9 +40,7 @@ const t = ui(lang);
                 <div class="project-detail__meta">
                   <span>{project.type}</span>
                   <span>
-                    {t.projectsPage.status}:{" "}
-                    {t.projectStatus[project.status as keyof typeof t.projectStatus] ??
-                      project.status}
+                    {t.projectsPage.status}: {project.statusLabel}
                   </span>
                 </div>
 
@@ -166,5 +165,23 @@ const t = ui(lang);
 
   .project-detail__actions {
     margin-top: 24px;
+  }
+
+  @media (max-width: 640px) {
+    .projects-page__grid {
+      gap: 16px;
+    }
+
+    .project-detail {
+      padding: 0;
+    }
+
+    .project-detail__summary {
+      font-size: 16px;
+    }
+
+    .project-detail__actions :global(.xp-button) {
+      width: 100%;
+    }
   }
 </style>

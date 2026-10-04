@@ -74,8 +74,16 @@ const {
   }
 
   @media (max-width: 640px) {
+    .xp-window__title {
+      white-space: normal;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-height: 1.25;
+    }
+
     .xp-window__body {
-      padding: 18px;
+      padding: 12px;
     }
   }
 </style>

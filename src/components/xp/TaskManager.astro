@@ -117,11 +117,13 @@ const tabs = [
 
   .task-manager__tabs {
     display: flex;
+    flex-wrap: wrap;
     gap: 2px;
     padding: 8px 8px 0;
   }
 
   .task-manager__tab {
+    min-height: 32px;
     padding: 6px 12px;
     border: 1px solid var(--xp-border-mid);
     border-bottom: 0;
@@ -167,7 +169,9 @@ const tabs = [
 
   .task-manager__header span,
   .task-manager__row span {
+    min-width: 0;
     padding: 7px 9px;
+    overflow-wrap: anywhere;
   }
 
   .task-manager__header span:first-child,
@@ -206,14 +210,18 @@ const tabs = [
     font-size: 11px;
   }
 
-  @media (max-width: 560px) {
+  @media (max-width: 640px) {
     .task-manager {
-      margin: -18px;
+      margin: -12px;
+    }
+
+    .task-manager__tab {
+      min-height: 40px;
     }
 
     .task-manager__header,
     .task-manager__row {
-      grid-template-columns: minmax(0, 1fr) 110px;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
     }
 
     .task-manager__footer {

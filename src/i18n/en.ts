@@ -86,15 +86,16 @@ export const en = {
   home: {
     welcomeTitle: "Welcome to notdepressed.dev",
     eyebrow: "Hi, I'm notDepresseDeveloper 👋",
-    headline: "I code, test, build and stream the messy parts.",
+    headline:
+      "I test things.\nI build things.\nI poke at them on stream.",
     metaTitle:
       "notDepresseDeveloper: coding, QA, side projects and livestreams.",
     metaDescription:
       "Streamer site for coding, QA, side projects, livestreams and a penguin that keeps showing up.",
     description:
-      "QA and automation are still the work. Here I say them out loud: side projects, bugs, and whatever chat decides to derail.",
-    viewProjects: "View My Projects",
-    readBlog: "Read My Blog",
+      "QA, automation, browser extensions,\nside projects and technical rabbit holes.",
+    viewProjects: "Projects",
+    readBlog: "Streams",
     aboutRegion: "About notDepresseDeveloper",
     projectsRegion: "Featured projects",
     notesRegion: "Latest engineering notes",

@@ -89,14 +89,14 @@ export const tr = {
     welcomeTitle: "notdepressed.dev'e hoş geldin",
     eyebrow: "Selam, ben notDepresseDeveloper 👋",
     headline:
-      "QA yapıyorum, küçük şeyler geliştiriyorum,\nbazen de bunları yayında yapıyorum.",
+      "Test ediyorum.\nGeliştiriyorum.\nYayında kurcalıyorum.",
     metaTitle: "notDepresseDeveloper: kod, QA, side project ve yayın.",
     metaDescription:
       "Kod, QA, side project, yayın ve arada görünen bir penguen için yayıncı sitesi.",
     description:
-      "API testing, automation, browser extension’lar ve\naklıma takılan side project’ler.\nBazen her şey düzgün gider, bazen debug yayınına dönüşür.",
+      "QA, automation, browser extension’lar,\nside project’ler ve teknik rabbit hole’lar.",
     viewProjects: "Projeler",
-    readBlog: "Yazılar",
+    readBlog: "Yayınlar",
     aboutRegion: "notDepresseDeveloper hakkında",
     projectsRegion: "Öne çıkan projeler",
     notesRegion: "Son yazılar",

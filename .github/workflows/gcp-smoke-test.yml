@@ -1,0 +1,45 @@
+
+name: GCP Connection Smoke Test
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/gcp-smoke-test.yml'
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: 'projects/707203590388/locations/global/workloadIdentityPools/github-actions-pool/providers/github-actions'
+          service_account: 'github-actions-deployer@project-0f732c02-8e48-467e-8b9.iam.gserviceaccount.com'
+
+      - name: Set up Google Cloud SDK
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Verify Compute Engine access
+        run: |
+          gcloud compute instances describe personal-host-01 \
+            --zone=us-central1-a \
+            --format="value(name,status)"
+
+      - name: Test SSH connection through IAP
+        run: |
+          gcloud compute ssh personal-host-01 \
+            --zone=us-central1-a \
+            --tunnel-through-iap \
+            --quiet \
+            --command="hostname && whoami && id"

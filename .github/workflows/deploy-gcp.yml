@@ -1,0 +1,80 @@
+
+name: Deploy to GCP
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: streamer-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Astro site
+        run: npm run build
+
+      - name: Verify build output
+        run: |
+          test -f dist/index.html
+          du -sh dist
+          echo "Build verification: PASS"
+
+      - name: Package build
+        run: tar -czf site.tar.gz -C dist .
+
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: 'projects/707203590388/locations/global/workloadIdentityPools/github-actions-pool/providers/github-actions'
+          service_account: 'github-actions-deployer@project-0f732c02-8e48-467e-8b9.iam.gserviceaccount.com'
+
+      - name: Set up Google Cloud SDK
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Upload build through IAP
+        run: |
+          gcloud compute scp site.tar.gz \
+            personal-host-01:~/site.tar.gz \
+            --zone=us-central1-a \
+            --tunnel-through-iap \
+            --quiet
+
+      - name: Deploy website
+        run: |
+          gcloud compute ssh personal-host-01 \
+            --zone=us-central1-a \
+            --tunnel-through-iap \
+            --quiet \
+            --command='
+              set -eu
+              umask 022
+              mkdir -p /opt/apps/streamer/releases/${{ github.sha }}
+              tar -xzf ~/site.tar.gz -C /opt/apps/streamer/releases/${{ github.sha }}
+              test -f /opt/apps/streamer/releases/${{ github.sha }}/index.html
+              ln -sfn /opt/apps/streamer/releases/${{ github.sha }} /opt/apps/streamer/current-next
+              mv -Tf /opt/apps/streamer/current-next /opt/apps/streamer/current
+              rm -f ~/site.tar.gz
+              echo "Deployment completed successfully"
+            '
